@@ -1,8 +1,13 @@
+import babel from "@rolldown/plugin-babel";
+import react, { reactCompilerPreset } from "@vitejs/plugin-react";
 import { defineConfig } from "vite";
-// @ts-expect-error - There are no types available
-import eslint from "vite-plugin-eslint";
 import tsconfigPaths from "vite-tsconfig-paths";
 
+// https://vite.dev/config/
 export default defineConfig({
-  plugins: [eslint(), tsconfigPaths()],
+    devtools: {
+        // Remove this `apply` property to enable devtools for build as well
+        apply: "serve"
+    },
+    plugins: [react(), babel({ presets: [reactCompilerPreset()] }), tsconfigPaths()]
 });

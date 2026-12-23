@@ -1,42 +1,11 @@
 {
-  "compilerOptions": {
-    "target": "ES2022",
-    "useDefineForClassFields": true,
-    "module": "ESNext",
-    "lib": [
-      "ES2022",
-      "DOM",
-      "DOM.Iterable"
-    ],
-    "types": [
-      "vite/client"
-    ],
-    "skipLibCheck": true,
-    /* Bundler mode */
-    "moduleResolution": "bundler",
-    "allowImportingTsExtensions": true,
-    "verbatimModuleSyntax": true,
-    "moduleDetection": "force",
-    "noEmit": true,
-    /* Linting */
-    "strict": true,
-    "noUnusedLocals": true,
-    "noUnusedParameters": true,
-    "erasableSyntaxOnly": true,
-    "noFallthroughCasesInSwitch": true,
-    "noUncheckedSideEffectImports": true,
-    /* Aliases */
-    "baseUrl": "./src",
-    "paths": {
-      "@/*": [
-        "*"
-      ],
+  "files": [],
+  "references": [
+    {
+      "path": "./tsconfig.app.json"
     },
-  },
-  "include": [
-    "src",
-    "eslint.config.ts",
-    "commitlint.config.ts",
-    "vite.config.ts"
+    {
+      "path": "./tsconfig.node.json"
+    }
   ]
 }
